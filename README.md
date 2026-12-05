@@ -8,7 +8,7 @@ The Windows application owns parsing, schema validation, target-version adapters
 
 - Catalog schema: 1
 - Channel: stable
-- Current revision: 1
+- Current revision: 2
 - Supported client versions: 0.2.4, 0.2.5, and 0.2.6
 - Signature: detached ECDSA P-256/SHA-256 in `catalog.json.sig`
 - Application-pinned public key: `catalog-public-key.pem`
