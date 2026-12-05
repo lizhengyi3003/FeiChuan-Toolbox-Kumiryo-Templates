@@ -1,0 +1,28 @@
+{
+  "catalogSchema": 1,
+  "channel": "stable",
+  "sequence": 1,
+  "publishedAtUtc": "2026-12-05T04:52:58.1140386+00:00",
+  "minimumToolboxVersion": "1.6.6",
+  "sourceCommit": "6df876cf566da81b882181b383694523cce4e236",
+  "templates": [
+    {
+      "clientVersion": "0.2.4",
+      "templateSchema": 1,
+      "sha256": "4a79f0523b28848442d5b5f5173946d3abc56c24cdb393bf7612b6336ed54a37",
+      "file": "templates/kumiryo/0.2.4.json"
+    },
+    {
+      "clientVersion": "0.2.5",
+      "templateSchema": 1,
+      "sha256": "9e629dd555ff792fe5da6ec3ff9fbe3db8c50cc0b5659aaa1fb5bae068d17e17",
+      "file": "templates/kumiryo/0.2.5.json"
+    },
+    {
+      "clientVersion": "0.2.6",
+      "templateSchema": 1,
+      "sha256": "7297bfaee75487c9975af79a140dd90d2a7a0141f3d6cd5151d15b45c6fd9b56",
+      "file": "templates/kumiryo/0.2.6.json"
+    }
+  ]
+}

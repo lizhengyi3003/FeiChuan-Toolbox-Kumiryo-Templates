@@ -1,0 +1,8 @@
+*.pfx
+*.p12
+*.key
+*.private
+kumiryo-template-catalog-private.pem
+catalog.json.sig.tmp
+TestResults/
+artifacts/
