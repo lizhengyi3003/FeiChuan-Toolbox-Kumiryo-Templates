@@ -687,7 +687,19 @@
         "wns.windows.com",
         "*.wns.windows.com",
         "notify.windows.com",
-        "*.notify.windows.com"
+        "*.notify.windows.com",
+        "*.shu.edu.cn",
+        "shu.edu.cn",
+        "sicau.edu.cn",
+        "*.sicau.edu.cn",
+        "msftconnecttest.com",
+        "*.msftconnecttest.com",
+        "msftncsi.com",
+        "*.msftncsi.com",
+        "captive.apple.com",
+        "connectivitycheck.gstatic.com",
+        "connectivitycheck.android.com",
+        "clients3.google.com"
       ],
       "routeMode": "config",
       "appendSystemDns": false
@@ -847,7 +859,19 @@
           "\u002B.cs.dds.microsoft.com",
           "\u002B.local",
           "\u002B.wns.windows.com",
-          "\u002B.notify.windows.com"
+          "\u002B.notify.windows.com",
+          "+.shu.edu.cn",
+          "shu.edu.cn",
+          "sicau.edu.cn",
+          "+.sicau.edu.cn",
+          "msftconnecttest.com",
+          "+.msftconnecttest.com",
+          "msftncsi.com",
+          "+.msftncsi.com",
+          "captive.apple.com",
+          "connectivitycheck.gstatic.com",
+          "connectivitycheck.android.com",
+          "clients3.google.com"
         ],
         "nameserver-policy": {
           "geosite:cn": "https://doh.pub/dns-query",
