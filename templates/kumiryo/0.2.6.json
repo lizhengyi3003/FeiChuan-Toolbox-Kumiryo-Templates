@@ -7,538 +7,628 @@
   "preserveDnsSelection": true,
   "settings": {
     "overrideDns": true,
-    "globalAddedRules": [
-      {
-        "id": 370543881726465141,
-        "value": "DOMAIN,api.xingchiapi.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465142,
-        "value": "DOMAIN,api.999555999.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465143,
-        "value": "DOMAIN-SUFFIX,sicau.edu.cn,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465144,
-        "value": "DOMAIN-SUFFIX,msftconnecttest.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465145,
-        "value": "DOMAIN-SUFFIX,msftncsi.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465146,
-        "value": "DOMAIN,captive.apple.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465147,
-        "value": "DOMAIN,connectivitycheck.gstatic.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465148,
-        "value": "DOMAIN,connectivitycheck.android.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465149,
-        "value": "DOMAIN,clients3.google.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465150,
-        "value": "DOMAIN-SUFFIX,shu.edu.cn,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465151,
-        "value": "DOMAIN-SUFFIX,r2049.cn,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465139,
-        "value": "DOMAIN-SUFFIX,wns.windows.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465140,
-        "value": "DOMAIN-SUFFIX,notify.windows.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465024,
-        "value": "DOMAIN-SUFFIX,phonelink.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465025,
-        "value": "DOMAIN-SUFFIX,my.microsoftpersonalcontent.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465026,
-        "value": "DOMAIN-SUFFIX,cs.dds.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465029,
-        "value": "PROCESS-NAME,YourPhoneAppProxy.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465032,
-        "value": "PROCESS-NAME,CrossDeviceSettingsHost.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465033,
-        "value": "PROCESS-NAME,CrossDeviceShareHost.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465034,
-        "value": "PROCESS-NAME,CrossDeviceStreamingHost.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465035,
-        "value": "PROCESS-NAME,CrossDeviceResume.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726465036,
-        "value": "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
-        "order": null
-      },
-      {
-        "id": 370543881726465037,
-        "value": "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
-        "order": null
-      },
-      {
-        "id": 370543881726465038,
-        "value": "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
-        "order": null
-      },
-      {
-        "id": 370543881726465039,
-        "value": "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve",
-        "order": null
-      },
-      {
-        "id": 370543881726464920,
-        "value": "DOMAIN-SUFFIX,edge.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464921,
-        "value": "DOMAIN-SUFFIX,api-edge.cognitive.microsofttranslator.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464922,
-        "value": "DOMAIN-SUFFIX,config.edge.skype.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464923,
-        "value": "DOMAIN-SUFFIX,login.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464924,
-        "value": "DOMAIN-SUFFIX,ssl.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464820,
-        "value": "DOMAIN-SUFFIX,onedrive.live.com,BiXin Network",
-        "order": null
-      },
-      {
-        "id": 370543881726464692,
-        "value": "PROCESS-NAME,OneDrive.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464693,
-        "value": "DOMAIN-SUFFIX,onedrive.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464695,
-        "value": "DOMAIN-SUFFIX,1drv.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464696,
-        "value": "DOMAIN-SUFFIX,1drv.ms,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464697,
-        "value": "DOMAIN-SUFFIX,livefilestore.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464698,
-        "value": "DOMAIN-SUFFIX,live.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464700,
-        "value": "DOMAIN-SUFFIX,storage.msn.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464701,
-        "value": "DOMAIN-SUFFIX,oauth.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464702,
-        "value": "DOMAIN-SUFFIX,g.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464703,
-        "value": "DOMAIN-SUFFIX,skydrive.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464704,
-        "value": "DOMAIN-SUFFIX,photos.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464705,
-        "value": "DOMAIN-SUFFIX,officeapps.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464706,
-        "value": "DOMAIN-SUFFIX,groups.office.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464709,
-        "value": "DOMAIN-SUFFIX,mesh.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464710,
-        "value": "DOMAIN-SUFFIX,oneclient.sfx.ms,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464711,
-        "value": "DOMAIN-SUFFIX,p.sfx.ms,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464712,
-        "value": "DOMAIN-SUFFIX,svc.ms,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464713,
-        "value": "DOMAIN-SUFFIX,spoprod-a.akamaihd.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464718,
-        "value": "DOMAIN-SUFFIX,token.cp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464719,
-        "value": "DOMAIN-SUFFIX,posarprodcssservice.accesscontrol.windows.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464720,
-        "value": "DOMAIN-SUFFIX,redemptionservices.accesscontrol.windows.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464587,
-        "value": "PROCESS-NAME,smartscreen.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464588,
-        "value": "PROCESS-NAME,CHXSmartScreen.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464589,
-        "value": "DOMAIN-SUFFIX,smartscreen.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464590,
-        "value": "DOMAIN-SUFFIX,smartscreen-prod.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464591,
-        "value": "DOMAIN-SUFFIX,checkappexec.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464592,
-        "value": "DOMAIN-SUFFIX,urs.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464483,
-        "value": "DOMAIN-SUFFIX,commerce.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464484,
-        "value": "DOMAIN-SUFFIX,graph.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464485,
-        "value": "DOMAIN-SUFFIX,profile.xboxlive.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464486,
-        "value": "DOMAIN-SUFFIX,xsts.auth.xboxlive.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464487,
-        "value": "DOMAIN-SUFFIX,storage.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464337,
-        "value": "PROCESS-NAME,CrossDeviceService.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464338,
-        "value": "PROCESS-NAME,CrossDeviceFilesHost.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464339,
-        "value": "PROCESS-NAME,PhoneExperienceHost.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464340,
-        "value": "PROCESS-NAME,YourPhoneAppProxyHost.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464356,
-        "value": "DOMAIN-SUFFIX,wcpstatic.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464357,
-        "value": "DOMAIN-SUFFIX,store-images.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464358,
-        "value": "DOMAIN-SUFFIX,dcg.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464217,
-        "value": "PROCESS-NAME,WinStore.App.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464218,
-        "value": "PROCESS-NAME,StoreExperienceHost.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464219,
-        "value": "PROCESS-NAME,StoreDesktopExtension.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464220,
-        "value": "DOMAIN-SUFFIX,apps.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464221,
-        "value": "DOMAIN-SUFFIX,displaycatalog.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464222,
-        "value": "DOMAIN-SUFFIX,storeedgefd.dsx.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464223,
-        "value": "DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464224,
-        "value": "DOMAIN-SUFFIX,store-images.s-microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464225,
-        "value": "DOMAIN-SUFFIX,storecatalogrevocation.storequality.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464226,
-        "value": "DOMAIN-SUFFIX,licensing.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464227,
-        "value": "DOMAIN-SUFFIX,licensing.md.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464228,
-        "value": "DOMAIN-SUFFIX,purchase.md.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464229,
-        "value": "DOMAIN-SUFFIX,collections.md.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464230,
-        "value": "DOMAIN-SUFFIX,delivery.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464231,
-        "value": "DOMAIN-SUFFIX,prod.do.dsp.mp.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464232,
-        "value": "DOMAIN-SUFFIX,storeedgecdn.microsoft.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464233,
-        "value": "DOMAIN-SUFFIX,img-prod-cms-rt-microsoft-com.akamaized.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464234,
-        "value": "DOMAIN-SUFFIX,img-s-msn-com.akamaized.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464100,
-        "value": "PROCESS-NAME,olk.exe,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464101,
-        "value": "DOMAIN-SUFFIX,outlook.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464102,
-        "value": "DOMAIN-SUFFIX,outlook.office.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464103,
-        "value": "DOMAIN-SUFFIX,outlook.office365.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464104,
-        "value": "DOMAIN-SUFFIX,outlook.cloud.microsoft,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464105,
-        "value": "DOMAIN-SUFFIX,outlook.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464106,
-        "value": "DOMAIN-SUFFIX,substrate.office.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464107,
-        "value": "DOMAIN-SUFFIX,outlook.office.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464108,
-        "value": "DOMAIN-SUFFIX,res.cdn.office.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464109,
-        "value": "DOMAIN-SUFFIX,attachments.office.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464110,
-        "value": "DOMAIN-SUFFIX,login.microsoftonline.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464111,
-        "value": "DOMAIN-SUFFIX,login.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464112,
-        "value": "DOMAIN-SUFFIX,login.windows.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464113,
-        "value": "DOMAIN-SUFFIX,account.live.com,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464114,
-        "value": "DOMAIN-SUFFIX,msauth.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464115,
-        "value": "DOMAIN-SUFFIX,msftauth.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464116,
-        "value": "DOMAIN-SUFFIX,msauthimages.net,DIRECT",
-        "order": null
-      },
-      {
-        "id": 370543881726464117,
-        "value": "DOMAIN-SUFFIX,msftauthimages.net,DIRECT",
-        "order": null
-      }
-    ],
+    "globalAddedRules":       [
+        {
+          "id": 370543881726465141,
+          "value": "DOMAIN,api.xingchiapi.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465142,
+          "value": "DOMAIN,api.999555999.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416705,
+          "value": "DOMAIN-SUFFIX,sicau.edu.cn,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416706,
+          "value": "DOMAIN-SUFFIX,msftconnecttest.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416707,
+          "value": "DOMAIN-SUFFIX,msftncsi.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416708,
+          "value": "DOMAIN,captive.apple.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416709,
+          "value": "DOMAIN,connectivitycheck.gstatic.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416710,
+          "value": "DOMAIN,connectivitycheck.android.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416711,
+          "value": "DOMAIN,clients3.google.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 1795455605499000,
+          "value": "DOMAIN-SUFFIX,shu.edu.cn,DIRECT",
+          "order": null
+        },
+        {
+          "id": 1795455605499001,
+          "value": "PROCESS-NAME,aTrustTray.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 1795455605499002,
+          "value": "PROCESS-NAME,aTrustAgent.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 1795455605499003,
+          "value": "PROCESS-NAME,aTrustXtunnel.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 1795455605499004,
+          "value": "IP-CIDR,202.120.119.254/32,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499005,
+          "value": "IP-CIDR,202.120.119.252/31,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499006,
+          "value": "IP-CIDR,202.120.119.248/30,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499007,
+          "value": "IP-CIDR,202.120.119.240/29,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499008,
+          "value": "IP-CIDR,202.120.119.224/28,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499009,
+          "value": "IP-CIDR,58.199.128.0/18,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499010,
+          "value": "IP-CIDR,49.52.108.0/22,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499011,
+          "value": "IP-CIDR,49.52.106.0/23,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499012,
+          "value": "IP-CIDR,49.52.105.0/24,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499013,
+          "value": "IP-CIDR,10.10.22.141/32,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499014,
+          "value": "IP-CIDR,10.3.1.0/24,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499015,
+          "value": "IP-CIDR,10.0.0.0/16,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499016,
+          "value": "IP-CIDR,2.0.0.255/32,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499017,
+          "value": "IP-CIDR,2.0.0.1/32,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 1795455605499018,
+          "value": "IP-CIDR,2.0.0.0/24,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 370543881726465139,
+          "value": "DOMAIN-SUFFIX,wns.windows.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465140,
+          "value": "DOMAIN-SUFFIX,notify.windows.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465024,
+          "value": "DOMAIN-SUFFIX,phonelink.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465025,
+          "value": "DOMAIN-SUFFIX,my.microsoftpersonalcontent.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465026,
+          "value": "DOMAIN-SUFFIX,cs.dds.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465029,
+          "value": "PROCESS-NAME,YourPhoneAppProxy.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465032,
+          "value": "PROCESS-NAME,CrossDeviceSettingsHost.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465033,
+          "value": "PROCESS-NAME,CrossDeviceShareHost.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465034,
+          "value": "PROCESS-NAME,CrossDeviceStreamingHost.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465035,
+          "value": "PROCESS-NAME,CrossDeviceResume.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726465036,
+          "value": "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 370543881726465037,
+          "value": "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 370543881726465038,
+          "value": "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 370543881726465039,
+          "value": "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve",
+          "order": null
+        },
+        {
+          "id": 370543881726464920,
+          "value": "DOMAIN-SUFFIX,edge.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464921,
+          "value": "DOMAIN-SUFFIX,api-edge.cognitive.microsofttranslator.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464922,
+          "value": "DOMAIN-SUFFIX,config.edge.skype.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464923,
+          "value": "DOMAIN-SUFFIX,login.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464924,
+          "value": "DOMAIN-SUFFIX,ssl.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464820,
+          "value": "DOMAIN-SUFFIX,onedrive.live.com,BiXin Network",
+          "order": null
+        },
+        {
+          "id": 370543881726464692,
+          "value": "PROCESS-NAME,OneDrive.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464693,
+          "value": "DOMAIN-SUFFIX,onedrive.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464695,
+          "value": "DOMAIN-SUFFIX,1drv.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464696,
+          "value": "DOMAIN-SUFFIX,1drv.ms,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464697,
+          "value": "DOMAIN-SUFFIX,livefilestore.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464698,
+          "value": "DOMAIN-SUFFIX,live.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464700,
+          "value": "DOMAIN-SUFFIX,storage.msn.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464701,
+          "value": "DOMAIN-SUFFIX,oauth.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464702,
+          "value": "DOMAIN-SUFFIX,g.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464703,
+          "value": "DOMAIN-SUFFIX,skydrive.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464704,
+          "value": "DOMAIN-SUFFIX,photos.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464705,
+          "value": "DOMAIN-SUFFIX,officeapps.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464706,
+          "value": "DOMAIN-SUFFIX,groups.office.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464709,
+          "value": "DOMAIN-SUFFIX,mesh.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464710,
+          "value": "DOMAIN-SUFFIX,oneclient.sfx.ms,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464711,
+          "value": "DOMAIN-SUFFIX,p.sfx.ms,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464712,
+          "value": "DOMAIN-SUFFIX,svc.ms,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464713,
+          "value": "DOMAIN-SUFFIX,spoprod-a.akamaihd.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464718,
+          "value": "DOMAIN-SUFFIX,token.cp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464719,
+          "value": "DOMAIN-SUFFIX,posarprodcssservice.accesscontrol.windows.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464720,
+          "value": "DOMAIN-SUFFIX,redemptionservices.accesscontrol.windows.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464587,
+          "value": "PROCESS-NAME,smartscreen.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464588,
+          "value": "PROCESS-NAME,CHXSmartScreen.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464589,
+          "value": "DOMAIN-SUFFIX,smartscreen.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464590,
+          "value": "DOMAIN-SUFFIX,smartscreen-prod.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464591,
+          "value": "DOMAIN-SUFFIX,checkappexec.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464592,
+          "value": "DOMAIN-SUFFIX,urs.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464483,
+          "value": "DOMAIN-SUFFIX,commerce.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464484,
+          "value": "DOMAIN-SUFFIX,graph.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464485,
+          "value": "DOMAIN-SUFFIX,profile.xboxlive.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464486,
+          "value": "DOMAIN-SUFFIX,xsts.auth.xboxlive.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464487,
+          "value": "DOMAIN-SUFFIX,storage.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464337,
+          "value": "PROCESS-NAME,CrossDeviceService.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464338,
+          "value": "PROCESS-NAME,CrossDeviceFilesHost.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464339,
+          "value": "PROCESS-NAME,PhoneExperienceHost.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464340,
+          "value": "PROCESS-NAME,YourPhoneAppProxyHost.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464356,
+          "value": "DOMAIN-SUFFIX,wcpstatic.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464357,
+          "value": "DOMAIN-SUFFIX,store-images.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464358,
+          "value": "DOMAIN-SUFFIX,dcg.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464217,
+          "value": "PROCESS-NAME,WinStore.App.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464218,
+          "value": "PROCESS-NAME,StoreExperienceHost.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464219,
+          "value": "PROCESS-NAME,StoreDesktopExtension.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464220,
+          "value": "DOMAIN-SUFFIX,apps.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464221,
+          "value": "DOMAIN-SUFFIX,displaycatalog.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464222,
+          "value": "DOMAIN-SUFFIX,storeedgefd.dsx.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464223,
+          "value": "DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464224,
+          "value": "DOMAIN-SUFFIX,store-images.s-microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464225,
+          "value": "DOMAIN-SUFFIX,storecatalogrevocation.storequality.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464226,
+          "value": "DOMAIN-SUFFIX,licensing.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464227,
+          "value": "DOMAIN-SUFFIX,licensing.md.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464228,
+          "value": "DOMAIN-SUFFIX,purchase.md.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464229,
+          "value": "DOMAIN-SUFFIX,collections.md.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464230,
+          "value": "DOMAIN-SUFFIX,delivery.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464231,
+          "value": "DOMAIN-SUFFIX,prod.do.dsp.mp.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464232,
+          "value": "DOMAIN-SUFFIX,storeedgecdn.microsoft.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464233,
+          "value": "DOMAIN-SUFFIX,img-prod-cms-rt-microsoft-com.akamaized.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464234,
+          "value": "DOMAIN-SUFFIX,img-s-msn-com.akamaized.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464100,
+          "value": "PROCESS-NAME,olk.exe,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464101,
+          "value": "DOMAIN-SUFFIX,outlook.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464102,
+          "value": "DOMAIN-SUFFIX,outlook.office.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464103,
+          "value": "DOMAIN-SUFFIX,outlook.office365.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464104,
+          "value": "DOMAIN-SUFFIX,outlook.cloud.microsoft,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464105,
+          "value": "DOMAIN-SUFFIX,outlook.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464106,
+          "value": "DOMAIN-SUFFIX,substrate.office.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464107,
+          "value": "DOMAIN-SUFFIX,outlook.office.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464108,
+          "value": "DOMAIN-SUFFIX,res.cdn.office.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464109,
+          "value": "DOMAIN-SUFFIX,attachments.office.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464110,
+          "value": "DOMAIN-SUFFIX,login.microsoftonline.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464111,
+          "value": "DOMAIN-SUFFIX,login.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464112,
+          "value": "DOMAIN-SUFFIX,login.windows.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464113,
+          "value": "DOMAIN-SUFFIX,account.live.com,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464114,
+          "value": "DOMAIN-SUFFIX,msauth.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464115,
+          "value": "DOMAIN-SUFFIX,msftauth.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464116,
+          "value": "DOMAIN-SUFFIX,msauthimages.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 370543881726464117,
+          "value": "DOMAIN-SUFFIX,msftauthimages.net,DIRECT",
+          "order": null
+        },
+        {
+          "id": 376405071241416704,
+          "value": "DOMAIN-SUFFIX,r2049.cn,DIRECT",
+          "order": null
+        }
+      ],
     "appSettingProps": {
       "locale": null,
       "onlyStatisticsProxy": true,
