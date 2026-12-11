@@ -1,8 +1,8 @@
 {
   "catalogSchema": 1,
   "channel": "stable",
-  "sequence": 4,
-  "publishedAtUtc": "2026-12-11T06:44:50.060275Z",
+  "sequence": 5,
+  "publishedAtUtc": "2026-12-11T07:58:36.113560Z",
   "minimumToolboxVersion": "1.6.6",
   "sourceCommit": "6df876cf566da81b882181b383694523cce4e236",
   "templates": [
@@ -21,7 +21,7 @@
     {
       "clientVersion": "0.2.6",
       "templateSchema": 1,
-      "sha256": "0c7738c0e9d49f3f9099eedbcd46fee3b2cc29de5a17a10e996f767e01ea006a",
+      "sha256": "632b0ad4d93be21b07f54e547c82e8d09b7d8015e803707c0d606633f825ce24",
       "file": "templates/kumiryo/0.2.6.json"
     }
   ]
