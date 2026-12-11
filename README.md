@@ -52,3 +52,8 @@ Never commit or upload the private signing key. If the key is lost or compromise
 - `https://cdn.jsdelivr.net/gh/lizhengyi3003/FeiChuan-Toolbox-Kumiryo-Templates@main/`
 
 See the application repository for architecture, release and security policies.
+
+
+## 项目维护
+
+[开发与自动化约定](docs/DEVELOPMENT.md) · [项目导航](https://github.com/lizhengyi3003)
