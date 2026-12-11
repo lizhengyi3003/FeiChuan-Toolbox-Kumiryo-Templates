@@ -3,11 +3,66 @@
   "name": "\u5185\u7F6E Kumiryo 0.2.6 \u8BBE\u7F6E",
   "sourceVersion": "0.2.6",
   "captured": "2026-11-02T00:13:25.240125+08:00",
-  "preserveExistingRules": true,
+  "preserveExistingRules": false,
   "preserveDnsSelection": true,
   "settings": {
     "overrideDns": true,
     "globalAddedRules": [
+      {
+        "id": 370543881726465141,
+        "value": "DOMAIN,api.xingchiapi.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465142,
+        "value": "DOMAIN,api.999555999.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465143,
+        "value": "DOMAIN-SUFFIX,sicau.edu.cn,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465144,
+        "value": "DOMAIN-SUFFIX,msftconnecttest.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465145,
+        "value": "DOMAIN-SUFFIX,msftncsi.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465146,
+        "value": "DOMAIN,captive.apple.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465147,
+        "value": "DOMAIN,connectivitycheck.gstatic.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465148,
+        "value": "DOMAIN,connectivitycheck.android.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465149,
+        "value": "DOMAIN,clients3.google.com,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465150,
+        "value": "DOMAIN-SUFFIX,shu.edu.cn,DIRECT",
+        "order": null
+      },
+      {
+        "id": 370543881726465151,
+        "value": "DOMAIN-SUFFIX,r2049.cn,DIRECT",
+        "order": null
+      },
       {
         "id": 370543881726465139,
         "value": "DOMAIN-SUFFIX,wns.windows.com,DIRECT",
